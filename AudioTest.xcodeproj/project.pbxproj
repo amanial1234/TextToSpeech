@@ -12,8 +12,8 @@
 		BB8DE4B726F9262A0016F864 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4B626F9262A0016F864 /* ViewController.swift */; };
 		BB8DE4BC26F9262F0016F864 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB8DE4BB26F9262F0016F864 /* Assets.xcassets */; };
 		BB8DE4BF26F9262F0016F864 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BB8DE4BD26F9262F0016F864 /* LaunchScreen.storyboard */; };
-		BB8DE4CA26F926300016F864 /* Speechify_AssessmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4C926F926300016F864 /* Speechify_AssessmentTests.swift */; };
-		BB8DE4D526F926300016F864 /* Speechify_AssessmentUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4D426F926300016F864 /* Speechify_AssessmentUITests.swift */; };
+		BB8DE4CA26F926300016F864 /* SpeechToTextTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4C926F926300016F864 /* SpeechToTextTests.swift */; };
+		BB8DE4D526F926300016F864 /* SpeechToTextUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4D426F926300016F864 /* SpeechToTextUITests.swift */; };
 		BB8DE4E626F92A060016F864 /* BrandColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4E526F92A060016F864 /* BrandColor.swift */; };
 		BB8DE4E926F92CE10016F864 /* BrandButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4E826F92CE10016F864 /* BrandButton.swift */; };
 		BB8DE4EB26F92DB90016F864 /* VibrateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8DE4EA26F92DB90016F864 /* VibrateHelper.swift */; };
@@ -29,30 +29,30 @@
 			containerPortal = BB8DE4A726F9262A0016F864 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = BB8DE4AE26F9262A0016F864;
-			remoteInfo = "Speechify Assessment";
+			remoteInfo = "SpeechToText";
 		};
 		BB8DE4D126F926300016F864 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BB8DE4A726F9262A0016F864 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = BB8DE4AE26F9262A0016F864;
-			remoteInfo = "Speechify Assessment";
+			remoteInfo = "SpeechToText";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		BB8DE4AF26F9262A0016F864 /* Speechify Assessment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Speechify Assessment.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB8DE4AF26F9262A0016F864 /* SpeechToText.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SpeechToText.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB8DE4B226F9262A0016F864 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		BB8DE4B426F9262A0016F864 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		BB8DE4B626F9262A0016F864 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		BB8DE4BB26F9262F0016F864 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BB8DE4BE26F9262F0016F864 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		BB8DE4C026F9262F0016F864 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		BB8DE4C526F926300016F864 /* Speechify AssessmentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Speechify AssessmentTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		BB8DE4C926F926300016F864 /* Speechify_AssessmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speechify_AssessmentTests.swift; sourceTree = "<group>"; };
+		BB8DE4C526F926300016F864 /* SpeechToTextTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SpeechToTextTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB8DE4C926F926300016F864 /* SpeechToTextTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechToTextTests.swift; sourceTree = "<group>"; };
 		BB8DE4CB26F926300016F864 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		BB8DE4D026F926300016F864 /* Speechify AssessmentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Speechify AssessmentUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		BB8DE4D426F926300016F864 /* Speechify_AssessmentUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speechify_AssessmentUITests.swift; sourceTree = "<group>"; };
+		BB8DE4D026F926300016F864 /* SpeechToTextUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SpeechToTextUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB8DE4D426F926300016F864 /* SpeechToTextUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechToTextUITests.swift; sourceTree = "<group>"; };
 		BB8DE4D626F926300016F864 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BB8DE4E526F92A060016F864 /* BrandColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandColor.swift; sourceTree = "<group>"; };
 		BB8DE4E826F92CE10016F864 /* BrandButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandButton.swift; sourceTree = "<group>"; };
@@ -91,9 +91,9 @@
 		BB8DE4A626F9262A0016F864 = {
 			isa = PBXGroup;
 			children = (
-				BB8DE4B126F9262A0016F864 /* Speechify Assessment */,
-				BB8DE4C826F926300016F864 /* Speechify AssessmentTests */,
-				BB8DE4D326F926300016F864 /* Speechify AssessmentUITests */,
+				BB8DE4B126F9262A0016F864 /* SpeechToText */,
+				BB8DE4C826F926300016F864 /* SpeechToTextTests */,
+				BB8DE4D326F926300016F864 /* SpeechToTextUITests */,
 				BB8DE4B026F9262A0016F864 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -101,14 +101,14 @@
 		BB8DE4B026F9262A0016F864 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				BB8DE4AF26F9262A0016F864 /* Speechify Assessment.app */,
-				BB8DE4C526F926300016F864 /* Speechify AssessmentTests.xctest */,
-				BB8DE4D026F926300016F864 /* Speechify AssessmentUITests.xctest */,
+				BB8DE4AF26F9262A0016F864 /* SpeechToText.app */,
+				BB8DE4C526F926300016F864 /* SpeechToTextTests.xctest */,
+				BB8DE4D026F926300016F864 /* SpeechToTextUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		BB8DE4B126F9262A0016F864 /* Speechify Assessment */ = {
+		BB8DE4B126F9262A0016F864 /* SpeechToText */ = {
 			isa = PBXGroup;
 			children = (
 				BB8DE4B226F9262A0016F864 /* AppDelegate.swift */,
@@ -120,25 +120,25 @@
 				BB8DE4BD26F9262F0016F864 /* LaunchScreen.storyboard */,
 				BB8DE4C026F9262F0016F864 /* Info.plist */,
 			);
-			path = "Speechify Assessment";
+			path = "SpeechToText";
 			sourceTree = "<group>";
 		};
-		BB8DE4C826F926300016F864 /* Speechify AssessmentTests */ = {
+		BB8DE4C826F926300016F864 /* SpeechToTextTests */ = {
 			isa = PBXGroup;
 			children = (
-				BB8DE4C926F926300016F864 /* Speechify_AssessmentTests.swift */,
+				BB8DE4C926F926300016F864 /* SpeechToTextTests.swift */,
 				BB8DE4CB26F926300016F864 /* Info.plist */,
 			);
-			path = "Speechify AssessmentTests";
+			path = "SpeechToTextTests";
 			sourceTree = "<group>";
 		};
-		BB8DE4D326F926300016F864 /* Speechify AssessmentUITests */ = {
+		BB8DE4D326F926300016F864 /* SpeechToTextUITests */ = {
 			isa = PBXGroup;
 			children = (
-				BB8DE4D426F926300016F864 /* Speechify_AssessmentUITests.swift */,
+				BB8DE4D426F926300016F864 /* SpeechToTextUITests.swift */,
 				BB8DE4D626F926300016F864 /* Info.plist */,
 			);
-			path = "Speechify AssessmentUITests";
+			path = "SpeechToTextUITests";
 			sourceTree = "<group>";
 		};
 		BB8DE4E726F92CD50016F864 /* Views */ = {
@@ -189,9 +189,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		BB8DE4AE26F9262A0016F864 /* Speechify Assessment */ = {
+		BB8DE4AE26F9262A0016F864 /* SpeechToText */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BB8DE4D926F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify Assessment" */;
+			buildConfigurationList = BB8DE4D926F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToText" */;
 			buildPhases = (
 				BB8DE4AB26F9262A0016F864 /* Sources */,
 				BB8DE4AC26F9262A0016F864 /* Frameworks */,
@@ -201,16 +201,16 @@
 			);
 			dependencies = (
 			);
-			name = "Speechify Assessment";
+			name = "SpeechToText";
 			packageProductDependencies = (
 			);
-			productName = "Speechify Assessment";
-			productReference = BB8DE4AF26F9262A0016F864 /* Speechify Assessment.app */;
+			productName = "SpeechToText";
+			productReference = BB8DE4AF26F9262A0016F864 /* SpeechToText.app */;
 			productType = "com.apple.product-type.application";
 		};
-		BB8DE4C426F926300016F864 /* Speechify AssessmentTests */ = {
+		BB8DE4C426F926300016F864 /* SpeechToTextTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BB8DE4DC26F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify AssessmentTests" */;
+			buildConfigurationList = BB8DE4DC26F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToTextTests" */;
 			buildPhases = (
 				BB8DE4C126F926300016F864 /* Sources */,
 				BB8DE4C226F926300016F864 /* Frameworks */,
@@ -221,17 +221,16 @@
 			dependencies = (
 				BB8DE4C726F926300016F864 /* PBXTargetDependency */,
 			);
-			name = "Speechify AssessmentTests";
-			productName = "Speechify AssessmentTests";
-			productReference = BB8DE4C526F926300016F864 /* Speechify AssessmentTests.xctest */;
+			name = "SpeechToTextTests";
+			productName = "SpeechToTextTests";
+			productReference = BB8DE4C526F926300016F864 /* SpeechToTextTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		BB8DE4CF26F926300016F864 /* Speechify AssessmentUITests */ = {
+		BB8DE4CF26F926300016F864 /* SpeechToTextUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BB8DE4DF26F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify AssessmentUITests" */;
+			buildConfigurationList = BB8DE4DF26F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToTextUITests" */;
 			buildPhases = (
 				BB8DE4CC26F926300016F864 /* Sources */,
-				BB8DE4CD26F926300016F864 /* Frameworks */,
 				BB8DE4CE26F926300016F864 /* Resources */,
 			);
 			buildRules = (
@@ -239,9 +238,9 @@
 			dependencies = (
 				BB8DE4D226F926300016F864 /* PBXTargetDependency */,
 			);
-			name = "Speechify AssessmentUITests";
-			productName = "Speechify AssessmentUITests";
-			productReference = BB8DE4D026F926300016F864 /* Speechify AssessmentUITests.xctest */;
+			name = "SpeechToTextUITests";
+			productName = "SpeechToTextUITests";
+			productReference = BB8DE4D026F926300016F864 /* SpeechToTextUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -266,7 +265,7 @@
 					};
 				};
 			};
-			buildConfigurationList = BB8DE4AA26F9262A0016F864 /* Build configuration list for PBXProject "Speechify Assessment" */;
+			buildConfigurationList = BB8DE4AA26F9262A0016F864 /* Build configuration list for PBXProject "SpeechToText" */;
 			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -281,9 +280,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				BB8DE4AE26F9262A0016F864 /* Speechify Assessment */,
-				BB8DE4C426F926300016F864 /* Speechify AssessmentTests */,
-				BB8DE4CF26F926300016F864 /* Speechify AssessmentUITests */,
+				BB8DE4AE26F9262A0016F864 /* SpeechToText */,
+				BB8DE4C426F926300016F864 /* SpeechToTextTests */,
+				BB8DE4CF26F926300016F864 /* SpeechToTextUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -336,7 +335,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB8DE4CA26F926300016F864 /* Speechify_AssessmentTests.swift in Sources */,
+				BB8DE4CA26F926300016F864 /* SpeechToTextTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -344,7 +343,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB8DE4D526F926300016F864 /* Speechify_AssessmentUITests.swift in Sources */,
+				BB8DE4D526F926300016F864 /* SpeechToTextUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -353,12 +352,12 @@
 /* Begin PBXTargetDependency section */
 		BB8DE4C726F926300016F864 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BB8DE4AE26F9262A0016F864 /* Speechify Assessment */;
+			target = BB8DE4AE26F9262A0016F864 /* SpeechToText */;
 			targetProxy = BB8DE4C626F926300016F864 /* PBXContainerItemProxy */;
 		};
 		BB8DE4D226F926300016F864 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = BB8DE4AE26F9262A0016F864 /* Speechify Assessment */;
+			target = BB8DE4AE26F9262A0016F864 /* SpeechToText */;
 			targetProxy = BB8DE4D126F926300016F864 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -498,13 +497,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 967Q89UR83;
-				INFOPLIST_FILE = "Speechify Assessment/Info.plist";
+				INFOPLIST_FILE = "SpeechToText/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-Assessment-App";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToText-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -518,13 +517,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 967Q89UR83;
-				INFOPLIST_FILE = "Speechify Assessment/Info.plist";
+				INFOPLIST_FILE = "SpeechToText/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-Assessment-App";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToText-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -538,18 +537,18 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = XYY68H4963;
-				INFOPLIST_FILE = "Speechify AssessmentTests/Info.plist";
+				INFOPLIST_FILE = "SpeechToTextTests/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-AssessmentTests";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToTextTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Speechify Assessment.app/Speechify Assessment";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpeechToText.app/SpeechToText";
 			};
 			name = Debug;
 		};
@@ -560,18 +559,18 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = XYY68H4963;
-				INFOPLIST_FILE = "Speechify AssessmentTests/Info.plist";
+				INFOPLIST_FILE = "SpeechToTextTests/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-AssessmentTests";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToTextTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Speechify Assessment.app/Speechify Assessment";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpeechToText.app/SpeechToText";
 			};
 			name = Release;
 		};
@@ -581,17 +580,17 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = XYY68H4963;
-				INFOPLIST_FILE = "Speechify AssessmentUITests/Info.plist";
+				INFOPLIST_FILE = "SpeechToTextUITests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-AssessmentUITests";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToTextUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Speechify Assessment";
+				TEST_TARGET_NAME = "SpeechToText";
 			};
 			name = Debug;
 		};
@@ -601,24 +600,24 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = XYY68H4963;
-				INFOPLIST_FILE = "Speechify AssessmentUITests/Info.plist";
+				INFOPLIST_FILE = "SpeechToTextUITests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.Speechify-AssessmentUITests";
+				PRODUCT_BUNDLE_IDENTIFIER = "me.alireza.SpeechToTextUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Speechify Assessment";
+				TEST_TARGET_NAME = "SpeechToText";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		BB8DE4AA26F9262A0016F864 /* Build configuration list for PBXProject "Speechify Assessment" */ = {
+		BB8DE4AA26F9262A0016F864 /* Build configuration list for PBXProject "SpeechToText" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BB8DE4D726F926300016F864 /* Debug */,
@@ -627,7 +626,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BB8DE4D926F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify Assessment" */ = {
+		BB8DE4D926F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToText" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BB8DE4DA26F926300016F864 /* Debug */,
@@ -636,7 +635,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BB8DE4DC26F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify AssessmentTests" */ = {
+		BB8DE4DC26F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToTextTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BB8DE4DD26F926300016F864 /* Debug */,
@@ -645,7 +644,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BB8DE4DF26F926300016F864 /* Build configuration list for PBXNativeTarget "Speechify AssessmentUITests" */ = {
+		BB8DE4DF26F926300016F864 /* Build configuration list for PBXNativeTarget "SpeechToTextUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BB8DE4E026F926300016F864 /* Debug */,

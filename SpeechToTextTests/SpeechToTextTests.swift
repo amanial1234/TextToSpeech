@@ -1,14 +1,14 @@
 //
-//  Speechify_AssessmentTests.swift
-//  Speechify AssessmentTests
+//  SpeechToTextTests.swift
+//  SpeechToTextTests
 //
 //  Created by Alireza on 9/21/21.
 //
 
 import XCTest
-@testable import Speechify_Assessment
+@testable import SpeechToText
 
-class Speechify_AssessmentTests: XCTestCase {
+class SpeechToTextTests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

@@ -1,17 +1,18 @@
-# Speechify-Assessment
-Convert live Speech to Text in app with Swift.
+# Speech-to-Text iOS App
+Convert live speech to text in iOS with Swift.
 
+## Requirements
+- Xcode Version 13 (13A233)
+- Swift Version 5.5
 
-- ## Requirements
-  - Xcode Version 13 (13A233)
-  - Swift Version 5.5
-  
-- ## Installation Instructions
+## Installation Instructions
+Install Xcode Version 13 (13A233) and open the .xcodeproj file with Xcode
 
-  Install Xcode Version 13 (13A233) and open Speechify Assessment.xcodeproj file with Xcode
+## Description
+This project implements real-time speech-to-text transcription in an iOS app using Apple's Speech framework. The app allows users to record audio, view transcribed text, and play back audio with text highlighting.
 
-- ## Description
-This project is my soolution for the Speechify Assesment provided in 
-https://fresh-hoodie-9f1.notion.site/Real-time-speech-to-text-transcription-95d3859910504ba6ac3670b106038d8e
-
-  Implementation of Converting Live Speech to Text in iOS App. To clarify why I didn't use Google API, in order to access this API I hadd to enable free trial of Google Cloud Account and this was taking longer than I expected because of my country banking regulations.
+## Features
+- Live speech recognition
+- Audio recording and playback
+- Text highlighting during playback
+- Modern iOS UI with custom styling

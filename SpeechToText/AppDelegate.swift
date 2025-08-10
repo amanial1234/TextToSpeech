@@ -1,6 +1,6 @@
 //
 //  AppDelegate.swift
-//  Speechify Assessment
+//  Speech-to-Text App
 //
 //  Created by Alireza on 9/21/21.
 //

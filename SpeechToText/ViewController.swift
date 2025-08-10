@@ -1,6 +1,6 @@
 //
 //  ViewController.swift
-//  Speechify Assessment
+//  Speech-to-Text App
 //
 //  Created by Alireza on 9/21/21.
 //
@@ -78,11 +78,19 @@ class ViewController: UIViewController {
         setupFonts()
         addViews()
         addActions()
+        setupViewModel()
     }
     
     override public func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
         viewModel.requestAuthorization()
+    }
+    
+    func setupViewModel() {
+        viewModel.textView = textView
+        viewModel.recordButton = recordButton
+        viewModel.playButton = playButton
+        viewModel.errorLabel = errorLabel
     }
     
     func addViews() {
@@ -112,8 +120,6 @@ extension ViewController {
 //MARK: - Make UI and Setup UI
 extension ViewController {
     func addButtonsStackView() {
-        viewModel.playButton = playButton
-        viewModel.recordButton = recordButton
         stackView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(stackView)
         NSLayoutConstraint.activate([
@@ -125,7 +131,6 @@ extension ViewController {
     }
     
     func addTitleLabel() {
-        viewModel.titleLabel = titleLabel
         titleLabel.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(titleLabel)
         NSLayoutConstraint.activate([
@@ -136,7 +141,6 @@ extension ViewController {
     }
     
     func addErrorLabel() {
-        viewModel.errorLabel = errorLabel
         errorLabel.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(errorLabel)
         NSLayoutConstraint.activate([
@@ -147,7 +151,6 @@ extension ViewController {
     }
     
     func addTextView() {
-        viewModel.textView = textView
         textView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(textView)
         NSLayoutConstraint.activate([

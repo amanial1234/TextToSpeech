@@ -1,6 +1,6 @@
 //
 //  AlertManager.swift
-//  Speechify Assessment
+//  Speech-to-Text App
 //
 //  Created by Alireza on 9/24/21.
 //
