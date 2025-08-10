@@ -14,5 +14,12 @@ This project implements real-time speech-to-text transcription in an iOS app usi
 ## Features
 - Live speech recognition
 - Audio recording and playback
+
+
 - Text highlighting during playback
 - Modern iOS UI with custom styling
+
+## Demo
+
+https://github.com/user-attachments/assets/31a11478-98fd-42c0-ac52-0ea2df2115e1
+
